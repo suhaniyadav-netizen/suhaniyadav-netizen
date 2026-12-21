@@ -53,4 +53,4 @@ Focused on full-stack development, backend systems, cybersecurity, and scalable 
 Building   → Scalable Full Stack Applications
 Exploring  → Cybersecurity & System Design
 Practicing → LeetCode • Codeforces
-Open To    → Open Source • Internships • Engineering Collaborations
+Open To    → Open Source • Internships • Engineering Collaborations 
